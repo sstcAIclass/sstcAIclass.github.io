@@ -1,4 +1,5 @@
 @import url('https://fonts.googleapis.com/css2?family=Jua&family=Nunito:wght@500;700;800;900&display=swap');
+.encyclopedia-link{margin:12px 0 0 12px;background:#fff}
 
 :root{--ink:#392a4e;--pink:#ffc7e3;--hot:#ff78ae;--lav:#ded2ff;--mint:#c9f3e5;--yellow:#ffe998;--paper:#fffdf9;--shadow:5px 6px 0 var(--ink)}
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--ink);background:#fff7fc;font:18px/1.5 'Jua','Nunito','Malgun Gothic',sans-serif;background-image:radial-gradient(#f5dff0 1.4px,transparent 1.4px);background-size:24px 24px}button,input{font:inherit}button{cursor:pointer}a{color:inherit;text-decoration:none}button:focus-visible,a:focus-visible,input:focus-visible{outline:4px solid #ff5b91;outline-offset:3px}.visually-hidden{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
