@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffe8f4">
+  <meta name="description" content="어린이도 쉽게 읽는 티니핑 백과사전. 이름을 검색하고 친구들을 살펴보세요.">
+  <title>티니핑 반짝 도감 | 어린이 백과사전</title>
+  <link rel="stylesheet" href="tiniping-style.css">
+  <link rel="stylesheet" href="fact-check.css">
+  <script src="tiniping-data.js" defer></script>
+  <script src="tiniping-app.js" defer></script>
+  <script src="fact-check.js" defer></script>
+</head>
+<body>
+  <header class="tp-header">
+    <a class="tp-brand" href="#top" aria-label="티니핑 반짝 도감 처음으로"><span class="tp-brand-mark" aria-hidden="true">✦</span> 티니핑 반짝 도감</a>
+    <a class="header-quiz" href="#quiz">퀴즈 풀기 ♡</a>
+  </header>
+  <main class="tp-main" id="top">
+    <section class="tp-hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow">한 장씩 펼쳐 보는 캐릭터 백과사전</p>
+        <h1 class="hero-title" id="hero-title">반짝반짝,<br><em>티니핑 친구들!</em></h1>
+        <p class="hero-desc">이름이 궁금한 친구를 찾아보세요. 카드를 누르면 어떤 친구인지 쉬운 말로 알려 줄게요.</p>
+        <a class="hero-cta" href="#explore">도감 펼치기 ✦</a>
+      </div>
+      <div class="hero-art" aria-hidden="true"><span class="hero-cloud cloud-one">☁</span><span class="hero-star star-one">✦</span><span class="hero-heart">♡</span><span class="hero-star star-two">✧</span><span class="hero-cloud cloud-two">☁</span></div>
+    </section>
+    <section class="story-strip" aria-label="이 도감 사용법"><span aria-hidden="true">📖</span><p><strong>탐험 방법</strong> 이름을 검색하거나, 종류를 고르고, 카드를 톡 눌러 보세요!</p></section>
+    <section id="explore" aria-labelledby="explore-title">
+      <div class="section-head"><div><p class="section-kicker">친구 도감</p><h2 id="explore-title">누가 궁금해?</h2></div><span class="count" id="result-count" aria-live="polite"></span></div>
+      <div class="toolbar"><label class="search-wrap"><span class="visually-hidden">티니핑 이름 검색</span><input class="search-input" id="search" type="search" placeholder="이름을 찾아보세요" autocomplete="off"></label><div class="chips" id="chips" role="group" aria-label="친구 종류 고르기"></div></div>
+      <div class="card-grid" id="card-grid"></div>
+      <div class="empty-state" id="empty-state" hidden><span aria-hidden="true">🔎</span><h3>찾는 친구가 없어요</h3><p>이름을 다시 적거나 ‘전체’를 눌러 보세요.</p></div>
+    </section>
+    <section class="fact-section" id="fact-check" aria-labelledby="fact-title" data-fact-page="tiniping">
+      <div class="fact-heading"><div><p class="section-kicker">레드의 팩트 체크</p><h2 id="fact-title">캐릭터 설명 검증표</h2></div><span class="fact-count" id="fact-count"></span></div>
+      <p class="fact-intro">각 카드의 소개, 자세한 설명, 도움말을 한 줄로 모았어요. 공식 작품 소개와 비교한 판정을 확인해 보세요.</p>
+      <div class="fact-legend" aria-label="판정 기준"><span class="fact-badge fact-true">● Fact</span><span class="fact-badge fact-partial">● 부분 사실</span><span class="fact-badge fact-false">● 거짓</span></div>
+      <div class="fact-table-wrap"><table class="fact-table"><caption class="visually-hidden">티니핑 설명 팩트 체크</caption><thead><tr><th scope="col">이름</th><th scope="col">페이지에 적힌 내용</th><th scope="col">판정 이유 · 근거</th><th scope="col">판정</th></tr></thead><tbody id="fact-table-body"></tbody></table></div>
+    </section>
+    <section class="quiz-section" id="quiz" aria-labelledby="quiz-title"><div class="section-head"><div><p class="section-kicker">알쏭달쏭 퀴즈</p><h2 id="quiz-title">누구일까요?</h2></div></div><div class="quiz-card"><p class="quiz-label">설명을 읽고 친구를 골라요 ✦</p><h3 id="quiz-question">문제를 준비하고 있어요…</h3><div class="quiz-options" id="quiz-options"></div><p class="quiz-feedback" id="quiz-feedback" role="status" aria-live="polite"></p><button class="quiz-next" id="quiz-next" type="button">다른 문제 풀기</button></div></section>
+  </main>
+  <footer class="tp-footer"><strong>✦ ♡ ✧</strong><p>좋아하는 친구를 하나씩 알아가요!</p><small>티니핑 반짝 도감 · 팬을 위한 비공식 학습 페이지</small></footer>
+  <dialog class="detail-dialog" id="detail-dialog" aria-labelledby="detail-name"><div class="dialog-card"><button class="dialog-close" id="dialog-close" type="button" aria-label="설명 닫기">×</button><div class="detail-emoji" id="detail-emoji"></div><span class="detail-group" id="detail-group"></span><h2 class="detail-name" id="detail-name"></h2><p class="detail-summary" id="detail-summary"></p><p class="detail-text" id="detail-text"></p><p class="detail-tip" id="detail-tip"></p><a class="detail-source" id="detail-source" target="_blank" rel="noopener noreferrer" hidden>자료 보기</a></div></dialog>
+</body>
+</html>
